@@ -1,0 +1,19 @@
+{% for product in products %}
+<div class="col-md-4">
+    <figure class="card card-product-grid">
+        <div class="img-wrap"> 
+            <img src="{{ product.image.url }}">
+        </div>
+        <figcaption class="info-wrap">
+            <a href="#" class="title mb-2">{{ product.name }}</a>
+            <div class="price-wrap mb-3">
+                <span class="price">${{ product.price }}</span>
+            </div>
+            <a href="#" class="btn btn-outline-primary">Edit</a>
+            <a href="#" class="btn btn-primary">View</a>
+            <hr>
+            <a href="#" class="btn btn-success btn-block">Promote</a>
+        </figcaption>
+    </figure>
+</div>
+{% endfor %}
